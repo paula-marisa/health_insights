@@ -1,5 +1,8 @@
 # Health Insights — SINASC (Nascimentos)
 
+**Portfolio summary / Resumo:** Projeto pessoal de aprendizagem com dados públicos do SINASC, simulando um fluxo de engenharia de dados de ponta a ponta. Tecnologias selecionadas: Python, SQL, Pandas, Snowflake, dbt, Databricks e Streamlit. Não é um sistema clínico em produção; utiliza dados públicos e não implica tratamento de processos clínicos reais.
+
+
 **Objetivo** 
 
 Este repositório demonstra o desenho e a implementação de uma pipeline de dados completa para o conjunto de dados SINASC (Sistema de Informações sobre Nascidos Vivos), disponibilizado pelo portal oficial do DataSUS. O objetivo é ingerir, transformar, modelar e expor dados brutos de saúde pública, através da simulação de uma solução de engenharia de dados de ponta a ponta. Todas as etapas foram pensadas para refletir boas práticas de engenharia, desde a recolha até à visualização.
